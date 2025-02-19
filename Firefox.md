@@ -2,4 +2,4 @@ The firefox theme is [Pink's Neocities](https://addons.mozilla.org/en-US/firefox
 To install it just go to the link and click install theme.
 
 ## Theme preview:
-![ffx](preview/firefox.png)
+![1](https://github.com/Axel-DaMage/Dotfiles/blob/main/preview/firefox.jpg)

@@ -1,6 +1,6 @@
 # Dotfiles Wiki
 ### Individual configs
-* [Btop]()
+* [Btop](https://github.com/Axel-DaMage/Dotfiles/wiki/Btop)
 * [Waybar]()
 * [Hyprland]()
 * [Firefox]()
